@@ -50,17 +50,13 @@ Choosing technology for teams without engineers, and mentoring people until they
 A goal management app that breaks a yearly goal down into months, weeks, and days, and lays it out as a mandala chart.<br/>
 <sub><i>Next.js, Supabase, Stripe, Cloudflare Workers</i></sub>
 
-**3.2 &nbsp; [Background Slideshow ↗](https://github.com/Cloud-Xero/obsidian-background-slideshow)** &nbsp; <sub>OPEN SOURCE · [Obsidian community](https://community.obsidian.md/plugins/background-slideshow)</sub><br/>
-An Obsidian plugin that shows a background image slideshow with fade transitions, from vault images, web URLs, or random photos.<br/>
-<sub><i>TypeScript, Obsidian API</i></sub>
-
-**3.3 &nbsp; [AI Plugins ↗](https://cloud-xero.github.io/ai-plugins/)** &nbsp; <sub>OPEN SOURCE · cloud-xero.github.io/ai-plugins</sub><br/>
-A catalog of Claude Code plugins for business strategy, marketing, and client development work.<br/>
-<sub><i>Claude Code, Next.js, GitHub Pages</i></sub>
-
-**3.4 &nbsp; [Skysight ↗](https://skysight.apsis-dx.com)** &nbsp; <sub>OPEN SOURCE · skysight.apsis-dx.com</sub><br/>
+**3.2 &nbsp; [Skysight ↗](https://skysight.apsis-dx.com)** &nbsp; <sub>OPEN SOURCE · skysight.apsis-dx.com</sub><br/>
 A macOS desktop app for viewing GitHub issues and PRs across multiple accounts and orgs, with keyboard-driven navigation and auto-refresh.<br/>
 <sub><i>Tauri v2, Rust, React, TypeScript</i></sub>
+
+**3.3 &nbsp; [Background Slideshow ↗](https://github.com/Cloud-Xero/obsidian-background-slideshow)** &nbsp; <sub>OPEN SOURCE · [Obsidian community](https://community.obsidian.md/plugins/background-slideshow)</sub><br/>
+An Obsidian plugin that shows a background image slideshow with fade transitions, from vault images, web URLs, or random photos.<br/>
+<sub><i>TypeScript, Obsidian API</i></sub>
 
 <br/>
 
@@ -70,13 +66,14 @@ A macOS desktop app for viewing GitHub issues and PRs across multiple accounts a
 
 <sub>Contract engagements, newest first. Clients are described by industry.</sub>
 
-| Period         | Role                | Engagement                                            |
-| -------------- | ------------------- | ----------------------------------------------------- |
-| 2024 — 2026    | Full-stack Engineer | Web development for a medical media company           |
-| 2023 — Present | DX Engineer         | DX for a sales company, as its only engineer          |
-| 2021 — Present | Technical Advisor   | Technical support for a web agency                    |
-| 2023 — 2024    | Full-stack Engineer | Feature development for a medical recruiting service  |
-| 2022 — 2023    | Corporate Engineer  | Internal tools for a marketplace app company          |
+| Period             | Role                | Engagement                                                        |
+| ------------------ | ------------------- | ----------------------------------------------------------------- |
+| Oct 2026 — Present | Full-stack Engineer | Live commerce (web) and audio streaming (web, mobile) development |
+| 2024 — Sep 2026    | Full-stack Engineer | Web development for a medical media company                       |
+| 2023 — Present     | DX Engineer         | DX for a sales company, as its only engineer                      |
+| 2021 — Present     | Technical Advisor   | Technical support for a web agency                                |
+| 2023 — 2024        | Full-stack Engineer | Feature development for a medical recruiting service              |
+| 2022 — 2023        | Corporate Engineer  | Internal tools for a marketplace app company                      |
 
 <sub>Details on <a href="https://komamiya.dev/work">komamiya.dev/work ↗</a></sub>
 
