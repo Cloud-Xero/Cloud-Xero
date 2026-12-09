@@ -89,12 +89,6 @@ Fixed whitespace leaking into empty textareas in EmDash’s Forms plugin, which 
 
 <br/>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Cloud-Xero/Cloud-Xero/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Cloud-Xero/Cloud-Xero/output/github-contribution-grid-snake.svg" />
-  <img src="https://raw.githubusercontent.com/Cloud-Xero/Cloud-Xero/output/github-contribution-grid-snake.svg" alt="Animated snake tracing my GitHub contribution grid" width="100%" />
-</picture>
-
 ---
 
 <sub>COLOPHON</sub><br/>**[komamiya.dev ↗](https://komamiya.dev)** &nbsp; · &nbsp; **[LinkedIn ↗](https://www.linkedin.com/in/hiroki-komamiya/)** &nbsp; · &nbsp; **[Email](mailto:hiroki-k@mail.grokbot.com)**<br/><sub>Available for selected projects · Tokyo, Japan</sub>
