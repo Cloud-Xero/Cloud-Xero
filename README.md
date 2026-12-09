@@ -1,10 +1,4 @@
-<a href="https://komamiya.dev">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-header-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/profile-header.svg" />
-    <img src="./assets/profile-header.svg" alt="Hiroki Komamiya — Independent Software Engineer, Tokyo, Japan. The engineer for teams that don’t have one. Visit the portfolio at komamiya.dev." width="100%" />
-  </picture>
-</a>
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=Cloud-Xero&theme=0)](https://git-wrapped.com/profiles/Cloud-Xero)
 
 <sub>PORTFOLIO</sub><br/>**[komamiya.dev ↗](https://komamiya.dev)** &nbsp; — &nbsp; Selected work, products, and how I work, in English and Japanese.
 
@@ -63,6 +57,10 @@ An Obsidian plugin that shows a background image slideshow with fade transitions
 **3.3 &nbsp; [AI Plugins ↗](https://cloud-xero.github.io/ai-plugins/)** &nbsp; <sub>OPEN SOURCE · cloud-xero.github.io/ai-plugins</sub><br/>
 A catalog of Claude Code plugins for business strategy, marketing, and client development work.<br/>
 <sub><i>Claude Code, Next.js, GitHub Pages</i></sub>
+
+**3.4 &nbsp; [Skysight ↗](https://skysight.apsis-dx.com)** &nbsp; <sub>OPEN SOURCE · skysight.apsis-dx.com</sub><br/>
+A macOS desktop app for viewing GitHub issues and PRs across multiple accounts and orgs, with keyboard-driven navigation and auto-refresh.<br/>
+<sub><i>Tauri v2, Rust, React, TypeScript</i></sub>
 
 <br/>
 
